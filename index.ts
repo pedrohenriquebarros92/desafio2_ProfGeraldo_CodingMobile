@@ -2,7 +2,5 @@ import { registerRootComponent } from 'expo';
 
 import App from './App';
 
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
+//Professor, preciso memorizar que o package.json, no expo, não usa index.ts no "main" e sim AppEntry.js, que é do expo. Eu tô neurótico com isso O.O
 registerRootComponent(App);
